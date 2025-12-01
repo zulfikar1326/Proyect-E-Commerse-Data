@@ -1,0 +1,23 @@
+{
+  "name": "proyect-e-commerse",
+  "version": "1.0.0",
+  "description": "Tugas Pak Haris",
+  "keywords": [
+    "coding"
+  ],
+  "homepage": "https://github.com/zulfikar1326/Proyect-E-Commerse-Data#readme",
+  "bugs": {
+    "url": "https://github.com/zulfikar1326/Proyect-E-Commerse-Data/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/zulfikar1326/Proyect-E-Commerse-Data.git"
+  },
+  "license": "ISC",
+  "author": "meking177",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
